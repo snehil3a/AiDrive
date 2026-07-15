@@ -8,7 +8,8 @@ IROS 2024
 
 ![Method](/method.jpg)
 
-## The AiDrive repository houses the code for AiDrive, a research project from the University of Michigan and ARL (presented at IROS 2024) that focuses on enhancing Large Language Model (LLM)-based autonomous driving agents by integrating embodied and social experiences. Built upon vision-language models like LLaVA and video processing techniques adapted from Video-ChatGPT, the system is designed to process driving video feeds. By pretraining on the BDD-X dataset and fine-tuning on the SDN dataset, the model learns to understand complex driving scenarios, allowing the agent to effectively reason about both physical driving maneuvers (embodied actions) and conversational interactions. 
+##   
+The AiDrive repository houses the code for AiDrive, a research project from the University of Michigan and ARL (presented at IROS 2024) that focuses on enhancing Large Language Model (LLM)-based autonomous driving agents by integrating embodied and social experiences. Built upon vision-language models like LLaVA and video processing techniques adapted from Video-ChatGPT, the system is designed to process driving video feeds. By pretraining on the BDD-X dataset and fine-tuning on the SDN dataset, the model learns to understand complex driving scenarios, allowing the agent to effectively reason about both physical driving maneuvers (embodied actions) and conversational interactions.
 The code is adopted from [video-chatgpt](https://github.com/mbzuai-oryx/Video-ChatGPT). We recommend setting up a conda environment for the project:
 ```shell
 conda create --name=drivlme python=3.10
